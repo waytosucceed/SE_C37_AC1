@@ -1,0 +1,189 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Choose the correct statement about the given figure:<br><img width='40%' src='./assests/images/1.png'><br>Statement 1: It has no line of symmetry.<br>Statement 2: It has 1 line of symmetry.<br>Statement 3: It has 2 lines of symmetry.<br>Statement 4: It has 3 lines of symmetry.",
+    "options": [
+      "Statement 1",
+      "Statement 2",
+      "Statement 3",
+      "Statement 4"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "How many letters in the given word have an axis of symmetry (vertical or horizontal)?<br><img width='40%' src='./assests/images/12.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3",
+    "question": "How many lines of symmetry does the given figure have?<br><img width='40%' src='./assests/images/2.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Zayn is trying to find out how many letters in his name have a line of symmetry. He carefully examines each letter to see if it can be folded perfectly in half along a straight line. How many letters in the name \"ZAYN\" have at least one line of symmetry?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "The number of lines of symmetry of the given grid is<br><img width='55%' src='./assests/images/4.png'>",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Observe the given figure carefully and determine the number of lines of symmetry.<br><img width='40%' src='./assests/images/6.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "The given shape is first reflected across the horizontal line of symmetry, then reflected across the vertical line of symmetry, and finally reflected again along the horizontal line of symmetry. What will be the final image of the shape?<br><img width='40%' src='./assests/images/7.png'>",
+    "options": [
+      "./optionImg/1.png",
+      "./optionImg/2.png",
+      "./optionImg/3.png",
+      "./optionImg/4.png"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Emma is making a symmetrical painting by folding her canvas down the middle and painting on one side. When she unfolds it, the paint transfers to the other side, creating a mirrored effect. How many lines of symmetry does her painting have?<br><img width='40%' src='./assests/images/8.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which of the following has only 2 lines of symmetry?",
+    "options": [
+      "Equilateral Triangle",
+      "Rhombus",
+      "Circle",
+      "none of these"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "David cuts a piece of paper into a specific shape. He finds that the shape can be folded evenly along a certain number of lines. How many lines of symmetry does David's shape have?<br><img width='40%' src='./assests/images/9.png'>",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "24"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Zara is creating squares and coloring them in a pattern. What is the minimum number of squares she needs to add to the left to achieve one vertical line of symmetry in her drawing?<br><img width='90%' src='./assests/images/10.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which of the following shapes has the highest number of lines of symmetry?",
+    "options": [
+      "Rectangle",
+      "Equilateral Triangle",
+      "Regular Hexagon",
+      "Parallelogram"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Sophie is creating a design for a logo and wants it to look the same when reflected in a mirror placed along a straight line. She draws a shape and places a mirror along different positions to test for symmetry. How many lines of symmetry does Sophie’s shape have?<br><img width='35%' src='./assests/images/11.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q14",
+    "question": "What is the least number of squares that need to be shaded to make the given figure symmetric?<br><img width='35%' src='./assests/images/21.png'>",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Ethan is looking at numbers on a digital clock that display in a certain format.<br><img width='35%' src='./assests/images/19.png'><br>He notices that some numbers have symmetry. The smallest two-digit number with two lines of symmetry is 11.<br>Which of the following is the largest two-digit number on a digital clock that has exactly 2 lines of symmetry?",
+    "options": [
+      "42",
+      "81",
+      "88",
+      "96"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16",
+    "question": "The minimum number of squares that must be shaded so that the given figure has exactly one line of symmetry is:<br><img width='35%' src='./assests/images/23.png'>",
+    "options": [
+      "13",
+      "11",
+      "9",
+      "7"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q17",
+    "question": "The minimum number of squares that must be shaded so that the given figure has at least one line of symmetry is:<br><img width='35%' src='./assests/images/27.png'>",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correct": 0
+  }
+]
